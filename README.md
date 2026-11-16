@@ -13,6 +13,29 @@
 
 Welcome to the PAT-Noxim, cycle accurate Network-on-Chip(NoC) simulator.
 
+## Tessera: the next step after PAT-Noxim
+
+PAT-Noxim is built on SystemC 2.2, and that sets some hard limits: a single
+thread, global state, network sizes fixed at compile time, and no way to look
+back into a run once it's finished. Rather than keep patching around them, I've
+started a new simulator from scratch.
+
+[**Tessera**](https://github.com/amin-norollah/Tessera) is a clean-room rewrite
+in Rust. It keeps what made PAT-Noxim useful (cycle-accurate virtual-channel
+routers, and power, area and thermal models with TEI-aware leakage) and adds
+deterministic runs, record and replay, trace-driven traffic, and a plugin API
+for routing and selection. It's open source under MIT/Apache-2.0.
+
+**I'm looking for developers who want to help build it.** If you've worked with
+PAT-Noxim or Noxim, you already know the domain better than most. Router
+features, parallel execution, validation against DSENT and HotSpot, and a web
+UI for replaying runs are all open. Have a look at the
+[help wanted](https://github.com/amin-norollah/Tessera/labels/help%20wanted)
+issues, or say hello in
+[Discussions](https://github.com/amin-norollah/Tessera/discussions).
+
+PAT-Noxim stays available here and keeps working as before.
+
 ## Description
 
 Networks-on-Chip (NoCs) have proven to be a low-latency and highly scalable in many-core architectures. Due to the importance of scalability, designers try to optimize latency, power and temperature across the network. Therefore, developing a precise tool to calculate the aforementioned attributes is of utmost importance. Designers need to evaluate their proposed techniques in a NoC simulated environment. So, we propose PAT-Noxim to address the shortcomings in design and post-design stages. PAT-Noxim, developed based on Access-Noxim, provides an environment to simulate a NoC in power consumption, area, delay and temperature models.
