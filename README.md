@@ -1,5 +1,7 @@
 # PAT-Noxim - the NoC Simulator
 
+> Its successor is [Tessera](https://github.com/amin-norollah/Tessera), a cycle-accurate NoC simulator in Rust ([project page](https://toyfox.app/en/apps/tessera/)).
+
 ![PAT-Noxim - Power, Area, and Temperature NoC Simulator](pat-noxim.jpg)
 
 ![C++](https://img.shields.io/badge/C++-00599C?style=flat&logo=cplusplus&logoColor=white)
@@ -169,3 +171,7 @@ All documentation is located in the **`docs/`** folder with the following guides
 **For complete file descriptions, see [docs/FILE_GUIDE.md](docs/FILE_GUIDE.md)**
 
 ## Description of simulator components
+
+---
+
+Made by [Amin Norollah](https://norollah.com). More of my apps and free tools: [toyfox.app](https://toyfox.app/en/).
